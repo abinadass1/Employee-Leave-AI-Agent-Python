@@ -1,0 +1,52 @@
+[
+    {
+        "employee_id": "EMP001",
+        "name": "Arun",
+        "department": "Development",
+        "leave_balance": {
+            "casual": 4,
+            "sick": 5,
+            "earned": 10
+        }
+    },
+    {
+        "employee_id": "EMP002",
+        "name": "Priya",
+        "department": "Testing",
+        "leave_balance": {
+            "casual": 6,
+            "sick": 5,
+            "earned": 12
+        }
+    },
+    {
+        "employee_id": "EMP003",
+        "name": "Karthik",
+        "department": "Data Science",
+        "leave_balance": {
+            "casual": 7,
+            "sick": 4,
+            "earned": 8
+        }
+    },
+    {
+        "employee_id": "EMP004",
+        "name": "Divya",
+        "department": "Human Resources",
+        "leave_balance": {
+            "casual": 5,
+            "sick": 6,
+            "earned": 9
+        }
+    },
+    {
+        "employee_id": "EMP005",
+        "name": "Sanjay",
+        "department": "Finance",
+        "leave_balance": {
+            "casual": 10,
+            "sick": 5,
+            "earned": 15
+        }
+    }
+]

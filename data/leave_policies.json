@@ -1,0 +1,17 @@
+{
+  "casual": {
+    "max_days_per_request": 3,
+    "minimum_notice_days": 2,
+    "requires_medical_certificate": false
+  },
+  "sick": {
+    "max_days_per_request": 5,
+    "minimum_notice_days": 0,
+    "requires_medical_certificate": true
+  },
+  "earned": {
+    "max_days_per_request": 10,
+    "minimum_notice_days": 7,
+    "requires_medical_certificate": false
+  }
+}
